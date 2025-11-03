@@ -1,11 +1,120 @@
 <!doctype html>
 <html lang="bn">
-  <head>
-    <meta charset="utf-8">
-    <title>Shayeakh Abdullah</title>
-  </head>
-  <body>
-    <h1>Welcome to my website 🎉</h1>
-    <p>This website contains my introduction</p>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>আমার সার্টিফিকেট পোর্টফোলিও</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #0b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { margin: 0; }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card .info {
+      padding: 15px;
+    }
+    .card .info h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #0b6;
+    }
+    .card .info p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: #555;
+    }
+    .card .info a {
+      display: inline-block;
+      padding: 6px 12px;
+      background: #0b6;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>আমার সার্টিফিকেট সংগ্রহ</h1>
+    <p>সব অর্জন এক জায়গায়</p>
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <!-- সার্টিফিকেট ১ -->
+      <div class="card">
+        <img src="cert1.jpg" alt="Certificate 1">
+        <div class="info">
+          <h3>IBM Data Science</h3>
+          <p>প্রাপ্তি: ২০২৪</p>
+          <a href="cert1.pdf" target="_blank">দেখুন</a>
+        </div>
+      </div>
+
+      <!-- সার্টিফিকেট ২ -->
+      <div class="card">
+        <img src="cert2.jpg" alt="Certificate 2">
+        <div class="info">
+          <h3>UNICEF Digital Skills</h3>
+          <p>প্রাপ্তি: ২০২3</p>
+          <a href="cert2.pdf" target="_blank">দেখুন</a>
+        </div>
+      </div>
+
+      <!-- সার্টিফিকেট ৩ -->
+      <div class="card">
+        <img src="cert3.jpg" alt="Certificate 3">
+        <div class="info">
+          <h3>WHO Health Awareness</h3>
+          <p>প্রাপ্তি: ২০২২</p>
+          <a href="cert3.pdf" target="_blank">দেখুন</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © ২০২৫ আমার পোর্টফোলিও
+  </footer>
+</body>
 </html>
